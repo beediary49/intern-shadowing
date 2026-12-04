@@ -1,5 +1,5 @@
 {
-  "version": "v59",
+  "version": "v60",
   "updated": "2026-12-04",
   "features": [
     "top-left-click-update",
@@ -31,6 +31,7 @@
     "part1-2945-patience-refund-split",
     "part1-3038-move-this-is-done-to-next-cue",
     "part1-3144-restore-i-mean-its-so-good",
-    "part1-3203-restore-okay-whats-up-and-extend-cue"
+    "part1-3203-restore-okay-whats-up-and-extend-cue",
+    "phrase-loop-default-on"
   ]
 }
