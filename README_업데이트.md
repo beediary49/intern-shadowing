@@ -14,3 +14,38 @@ GitHub에는 ZIP이 아닌 **압축 해제한 파일들**을 저장소 루트에
 - 00:22:38.72~00:22:53.80: `Eager to learn.` → `But I'll get there. Eager to learn.`
 - 원본 SRT와 사용자 화면 자막을 기준으로 누락된 앞부분 복원.
 - 재생 시간 및 문장 시작점 변경 없음. 기존 기록 키 유지.
+
+
+## v55 (2026-12-04) — Part 1 28:25~29:13 문장 분리
+- 28:25.84~28:45.64: I will personally see the dresses before they are FedExed.
+- 28:45.64~29:13.36: And I promise you they will be at your front door by 9:00 a.m. Friday, okay?
+- 원본 SRT의 전환 시점 기준. 영상 프레임 직접 대조는 아님.
+- 기존 첫 문장 시작 시간 유지해 관련 학습 기록 키를 보존합니다.
+
+
+## v56 — Part 1 29:45~30:18 문장 분리
+- 29:45.44 ~ 30:02.64: Oh, thank you so much for your patience.
+- 30:02.64 ~ 30:18.12: And I am gonna refund you back all your money. It's the...
+- 원본 SRT에 기재된 반복 전환 시간 기준, 실제 영상 프레임 재검증은 수행하지 않음.
+- 첫 문장 시작 시간 유지하여 기존 학습 기록 연결 유지.
+
+
+## v57 — Part 1 30:18~31:08 싱크 교정
+- 30:18.20~30:38.36: Hey, you check this one off your list, okay?
+- 30:38.44~31:08.40: This is done. And, Rachel, have a great wedding.
+- 원본 Part 1 SRT에서 30:38.44에 This is done 시작을 확인하여 다음 학습 구간으로 이동했습니다.
+- 학습 시작 시각(키)과 영상 저장, 학습 기록은 유지됩니다.
+
+
+## v58 — Part 1 31:44~32:03 싱크 수정
+- 기존: `You learn so much.`
+- 수정: `I mean, it's so good. You learn so much.`
+- 재생 구간 31:44.28~32:03.84 유지. SRT와 사용자 캡처에 나타난 누락 문구 복원.
+- 기존 시작 시점 유지로 문장별 학습 기록 키 변경 없음.
+
+
+## v59 — Part 1 32:03 싱크 수정
+- `What am I doing?` → `Okay, what's up? What am I doing?`
+- 원본 SRT 해당 문장: 32:03.92~32:06.20. 기존 학습 구간 0.92초를 2.28초로 수정.
+- 다음 Cameron 문장 시작을 32:06.20으로 변경; `originalStart`를 사용하여 기존 메모·즐겨찾기·학습 완료 키 유지.
+- SRT의 32:04.92~32:06.20은 다음 자막과 겹치므로 영상 실제 재생에서는 대사 경계 검증 권장.

@@ -1,6 +1,6 @@
 {
-  "version": "v54",
-  "updated": "2026-11-25",
+  "version": "v59",
+  "updated": "2026-12-04",
   "features": [
     "top-left-click-update",
     "network-first-service-worker",
@@ -26,6 +26,11 @@
     "sticky-memo-save-at-note-panel-bottom-right",
     "part1-1940-restore-so-ill-see-you",
     "part1-1956-2021-split-caption-sync",
-    "part1-2238-restore-but-ill-get-there"
+    "part1-2238-restore-but-ill-get-there",
+    "part1-2825-2913-fedex-sentence-split",
+    "part1-2945-patience-refund-split",
+    "part1-3038-move-this-is-done-to-next-cue",
+    "part1-3144-restore-i-mean-its-so-good",
+    "part1-3203-restore-okay-whats-up-and-extend-cue"
   ]
 }

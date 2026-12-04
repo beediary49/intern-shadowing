@@ -913,12 +913,24 @@
   },
   {
     "start": 1705.84,
-    "end": 1753.36,
-    "text": "I will personally see the dresses before they are FedExed, and I promise you they will be at your front door by 9:00 a.m. Friday, okay?",
-    "repeats": 6,
+    "end": 1725.64,
+    "text": "I will personally see the dresses before they are FedExed.",
+    "repeats": 1,
     "occurrences": [
       [
         1705.84,
+        1725.64
+      ]
+    ]
+  },
+  {
+    "start": 1725.64,
+    "end": 1753.36,
+    "text": "And I promise you they will be at your front door by 9:00 a.m. Friday, okay?",
+    "repeats": 1,
+    "occurrences": [
+      [
+        1725.64,
         1753.36
       ]
     ]
@@ -937,12 +949,24 @@
   },
   {
     "start": 1785.44,
-    "end": 1818.12,
-    "text": "Oh, thank you so much for your patience, and I am gonna refund you back all your money. it's the...",
+    "end": 1802.64,
+    "text": "Oh, thank you so much for your patience.",
     "repeats": 1,
     "occurrences": [
       [
         1785.44,
+        1802.64
+      ]
+    ]
+  },
+  {
+    "start": 1802.64,
+    "end": 1818.12,
+    "text": "And I am gonna refund you back all your money. It's the...",
+    "repeats": 1,
+    "occurrences": [
+      [
+        1802.64,
         1818.12
       ]
     ]
@@ -950,7 +974,7 @@
   {
     "start": 1818.2,
     "end": 1838.36,
-    "text": "Okay, hey, you check this one off your list, okay? This is done.",
+    "text": "Hey, you check this one off your list, okay?",
     "repeats": 1,
     "occurrences": [
       [
@@ -962,7 +986,7 @@
   {
     "start": 1838.44,
     "end": 1868.4,
-    "text": "And, Rachel, have a great wedding.",
+    "text": "This is done. And, Rachel, have a great wedding.",
     "repeats": 1,
     "occurrences": [
       [
@@ -1022,7 +1046,7 @@
   {
     "start": 1904.28,
     "end": 1923.84,
-    "text": "You learn so much.",
+    "text": "I mean, it's so good. You learn so much.",
     "repeats": 1,
     "occurrences": [
       [
@@ -1033,27 +1057,28 @@
   },
   {
     "start": 1923.92,
-    "end": 1924.84,
-    "text": "What am I doing?",
+    "end": 1926.2,
+    "text": "Okay, what's up? What am I doing?",
     "repeats": 1,
     "occurrences": [
       [
         1923.92,
-        1924.84
+        1926.2
       ]
     ]
   },
   {
-    "start": 1924.92,
+    "start": 1926.2,
     "end": 1940.8,
     "text": "Okay, Cameron was waiting for you, but had another meeting.",
     "repeats": 1,
     "occurrences": [
       [
-        1924.92,
+        1926.2,
         1940.8
       ]
-    ]
+    ],
+    "originalStart": 1924.92
   },
   {
     "start": 1940.88,
