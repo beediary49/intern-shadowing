@@ -55,3 +55,16 @@ GitHub에는 ZIP이 아닌 **압축 해제한 파일들**을 저장소 루트에
 - 앱을 열면 구간 반복이 자동으로 ON으로 시작합니다.
 - 사용 중 버튼을 누르면 OFF로 전환할 수 있습니다. 앱을 새로 시작하면 ON으로 돌아옵니다.
 - 기존 학습 기록, IndexedDB 영상 보관함 및 Google 동기화에 영향이 없습니다.
+
+
+## v61 — Part 1 35:49~41:07 화면 자막 6건 보정
+
+- 2149.56~2161.48초: Hey, Ben. How's it goin'?
+- 2161.56~2163.04초: It's going good, real good. Thank you.
+- 2163.12~2189.48초: Excellent. Take a seat around the corner, and someone from talent acquisition will come get you.
+- 2355.12~2374.04초: I love that five. Can we make it more graphic?
+- 2392.24~2415.20초: That is a great red. It is going to fly outta here.
+- 2451.76~2467.76초: Mia? Tell me that thing again.
+
+- 문장 시작/종료 시간은 유지하여 기존 구간 반복 및 학습 기록 키를 보존합니다.
+- 캡처 화면 자막과 Part 1 SRT를 비교해 빠진 부분을 복원했습니다. 실영상 재생 테스트는 별도 필요합니다.
