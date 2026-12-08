@@ -1502,12 +1502,36 @@
   },
   {
     "start": 2588.24,
-    "end": 2648.12,
-    "text": "This is the first time we are hiring senior interns, so some of our intern questions may not exactly fit your profile, but we're gonna go for it anyway, okay?",
+    "end": 2606.44,
+    "text": "This is the first time we are hiring senior interns.",
     "repeats": 1,
     "occurrences": [
       [
         2588.24,
+        2606.44
+      ]
+    ]
+  },
+  {
+    "start": 2606.44,
+    "end": 2630.08,
+    "text": "So some of our intern questions may not exactly fit your profile.",
+    "repeats": 1,
+    "occurrences": [
+      [
+        2606.44,
+        2630.08
+      ]
+    ]
+  },
+  {
+    "start": 2630.08,
+    "end": 2648.12,
+    "text": "But we're gonna go for it anyway, okay?",
+    "repeats": 1,
+    "occurrences": [
+      [
+        2630.08,
         2648.12
       ]
     ]

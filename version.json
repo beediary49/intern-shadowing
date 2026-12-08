@@ -1,6 +1,6 @@
 {
-  "version": "v61",
-  "updated": "2026-12-05",
+  "version": "v62",
+  "updated": "2026-12-07",
   "features": [
     "top-left-click-update",
     "network-first-service-worker",
@@ -33,6 +33,7 @@
     "part1-3144-restore-i-mean-its-so-good",
     "part1-3203-restore-okay-whats-up-and-extend-cue",
     "phrase-loop-default-on",
-    "part1-35m49-41m07-six-caption-sync-fixes"
+    "part1-35m49-41m07-six-caption-sync-fixes",
+    "part1-4308-4408-split-into-three-cues"
   ]
 }

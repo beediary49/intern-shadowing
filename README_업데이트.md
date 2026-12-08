@@ -68,3 +68,11 @@ GitHub에는 ZIP이 아닌 **압축 해제한 파일들**을 저장소 루트에
 
 - 문장 시작/종료 시간은 유지하여 기존 구간 반복 및 학습 기록 키를 보존합니다.
 - 캡처 화면 자막과 Part 1 SRT를 비교해 빠진 부분을 복원했습니다. 실영상 재생 테스트는 별도 필요합니다.
+
+
+## v62 — Part 1 43:08~44:08 세 문장 분리
+- 43:08.24–43:26.44: This is the first time we are hiring senior interns.
+- 43:26.44–43:50.08: So some of our intern questions may not exactly fit your profile.
+- 43:50.08–44:08.12: But we're gonna go for it anyway, okay?
+- 최초 문장 시작시간 유지(기존 기록 키 유지), 원본 SRT 전환 시간에 맞춰 분리.
+- 기존 영상 보관함/구간 반복 기본 ON/Google 기록 보존.
