@@ -1,5 +1,5 @@
 {
-  "version": "v63",
+  "version": "v64",
   "updated": "2026-12-10",
   "features": [
     "top-left-click-update",
@@ -35,6 +35,9 @@
     "phrase-loop-default-on",
     "part1-35m49-41m07-six-caption-sync-fixes",
     "part1-4308-4408-split-into-three-cues",
-    "align-script-to-current-video-on-startup"
+    "align-script-to-current-video-on-startup",
+    "korean-to-english-recall-on-completion-check",
+    "translation-cache-local",
+    "quiz-answer-compare-and-complete"
   ]
 }
