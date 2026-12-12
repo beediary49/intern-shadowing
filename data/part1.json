@@ -1551,7 +1551,7 @@
   {
     "start": 2649.24,
     "end": 2668.28,
-    "text": "Where'd you go to school?",
+    "text": "Okay, good. Where'd you go to school?",
     "repeats": 1,
     "occurrences": [
       [
@@ -1599,7 +1599,7 @@
   {
     "start": 2710.96,
     "end": 2729.24,
-    "text": "He graduated in 2009.",
+    "text": "Probably not. He graduated in 2009.",
     "repeats": 1,
     "occurrences": [
       [
@@ -1731,7 +1731,7 @@
   {
     "start": 2918.16,
     "end": 2920.36,
-    "text": "Yeah, I get it.",
+    "text": "Oh, no, no. Yeah, I get it.",
     "repeats": 1,
     "occurrences": [
       [
@@ -1754,12 +1754,24 @@
   },
   {
     "start": 2949.4,
-    "end": 3000.56,
-    "text": "Okay, Benjamin. Now, I'm gonna ask you one of our more telling questions for all of our interns, so I want you to, like, this is the one to really think about, okay?",
+    "end": 2982.56,
+    "text": "Okay, Benjamin. Now, I'm gonna ask you one of our more telling questions for all of our interns.",
     "repeats": 1,
     "occurrences": [
       [
         2949.4,
+        2982.56
+      ]
+    ]
+  },
+  {
+    "start": 2982.64,
+    "end": 3000.56,
+    "text": "So I want you to, like, this is the one to really think about, okay?",
+    "repeats": 1,
+    "occurrences": [
+      [
+        2982.64,
         3000.56
       ]
     ]
@@ -1803,7 +1815,7 @@
   {
     "start": 3031.84,
     "end": 3050.32,
-    "text": "Did not realize you were 70.",
+    "text": "Wait. Did not realize you were 70.",
     "repeats": 1,
     "occurrences": [
       [

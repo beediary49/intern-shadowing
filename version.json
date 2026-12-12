@@ -1,6 +1,6 @@
 {
-  "version": "v64",
-  "updated": "2026-12-10",
+  "version": "v66",
+  "updated": "2026-12-12",
   "features": [
     "top-left-click-update",
     "network-first-service-worker",
@@ -38,6 +38,8 @@
     "align-script-to-current-video-on-startup",
     "korean-to-english-recall-on-completion-check",
     "translation-cache-local",
-    "quiz-answer-compare-and-complete"
+    "quiz-answer-compare-and-complete",
+    "part1-44to49-restore-three-missing-phrases",
+    "part1-49to51-script-memo-synchronization"
   ]
 }
