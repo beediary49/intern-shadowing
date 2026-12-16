@@ -1947,7 +1947,7 @@
   {
     "start": 3221.2,
     "end": 3242.12,
-    "text": "We had a whole, big conversation about it.",
+    "text": "Really? We had a whole, big conversation about it.",
     "repeats": 1,
     "occurrences": [
       [
@@ -1959,7 +1959,7 @@
   {
     "start": 3242.2,
     "end": 3244.08,
-    "text": "Okay, remind me.",
+    "text": "We did? Okay, remind me.",
     "repeats": 1,
     "occurrences": [
       [
@@ -1983,7 +1983,7 @@
   {
     "start": 3266.28,
     "end": 3270.88,
-    "text": "Seniors in life.",
+    "text": "No, no, no. Seniors in life.",
     "repeats": 1,
     "occurrences": [
       [
@@ -1995,7 +1995,7 @@
   {
     "start": 3270.96,
     "end": 3289.52,
-    "text": "Seniors in life. Older people.",
+    "text": "No, no, no. Seniors in life. Older people.",
     "repeats": 1,
     "occurrences": [
       [
@@ -2066,12 +2066,24 @@
   },
   {
     "start": 3399.32,
-    "end": 3450.44,
-    "text": "I mean, imagine having an intern with a lifetime of experience as opposed to somebody who spent the last four years of their life playing beer pong.",
+    "end": 3424.72,
+    "text": "I mean, imagine having an intern with a lifetime of experience.",
     "repeats": 1,
     "occurrences": [
       [
         3399.32,
+        3424.72
+      ]
+    ]
+  },
+  {
+    "start": 3424.72,
+    "end": 3450.44,
+    "text": "As opposed to somebody who spent the last four years of their life playing beer pong.",
+    "repeats": 1,
+    "occurrences": [
+      [
+        3424.72,
         3450.44
       ]
     ]
@@ -2151,7 +2163,7 @@
   {
     "start": 3539.4,
     "end": 3556.52,
-    "text": "You know how I am with my parents.",
+    "text": "You know how I am with my parents. This could be...",
     "repeats": 1,
     "occurrences": [
       [
@@ -2271,7 +2283,7 @@
   {
     "start": 3715.64,
     "end": 3736.0,
-    "text": "But how long do I have to do this for?",
+    "text": "But how long do I have to do this for? Minimum?",
     "repeats": 1,
     "occurrences": [
       [
@@ -2319,7 +2331,7 @@
   {
     "start": 3797.4,
     "end": 3800.72,
-    "text": "New interns, welcome to A TF.",
+    "text": "New interns, welcome to ATF.",
     "repeats": 1,
     "occurrences": [
       [

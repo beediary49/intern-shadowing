@@ -1,6 +1,6 @@
 {
-  "version": "v66",
-  "updated": "2026-12-12",
+  "version": "v67",
+  "updated": "2026-12-16",
   "features": [
     "top-left-click-update",
     "network-first-service-worker",
@@ -40,6 +40,8 @@
     "translation-cache-local",
     "quiz-answer-compare-and-complete",
     "part1-44to49-restore-three-missing-phrases",
-    "part1-49to51-script-memo-synchronization"
+    "part1-49to51-script-memo-synchronization",
+    "part1-53to63-captions-restored",
+    "part1-56m39-split-57m04"
   ]
 }
